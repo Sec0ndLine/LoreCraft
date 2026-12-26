@@ -4,7 +4,7 @@ About ten minutes, from installing the app to your first review.
 
 ## 1. Install
 
-Look under [Releases](https://github.com/Sec0ndLine/Studymanabu/releases) for the newest version.
+Look under [Releases](https://github.com/Sec0ndLine/LoreCraft/releases) for the newest version.
 
 **Windows 10 and 11:** download `LoreCraft-…-Windows-Installer.exe`, double-click it and follow the steps. If Windows shows a blue warning, choose **More info**, then **Run anyway**. It appears because the installer is not signed.
 

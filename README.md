@@ -8,7 +8,7 @@
 
 Notes, an infinite canvas and flashcards in one app that belongs to you.
 
-[![Tests](https://github.com/Sec0ndLine/Studymanabu/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/Sec0ndLine/Studymanabu/actions/workflows/tests.yml)
+[![Tests](https://github.com/Sec0ndLine/LoreCraft/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/Sec0ndLine/LoreCraft/actions/workflows/tests.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-842d41)](LICENSE)
 ![Runs on Linux](https://img.shields.io/badge/runs_on-Linux-55464b)
 ![No account needed](https://img.shields.io/badge/account-not_needed-55464b)
@@ -135,7 +135,7 @@ All details are in the [feature guide](docs/features.md).
 
 ## Install
 
-Finished files appear under [Releases](https://github.com/Sec0ndLine/Studymanabu/releases). If there is none yet, you can [build the app yourself](#build-it-yourself).
+Finished files appear under [Releases](https://github.com/Sec0ndLine/LoreCraft/releases). If there is none yet, you can [build the app yourself](#build-it-yourself).
 
 | System | File | How |
 |---|---|---|

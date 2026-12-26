@@ -4,7 +4,7 @@
 
 Please report security problems **privately**, not as a public issue:
 
-1. Open [Security › Report a vulnerability](https://github.com/Sec0ndLine/Studymanabu/security/advisories/new).
+1. Open [Security › Report a vulnerability](https://github.com/Sec0ndLine/LoreCraft/security/advisories/new).
 2. Describe what is possible and how it can be repeated. English or German, both are fine.
 3. Do not send real study data or API keys.
 
@@ -12,7 +12,7 @@ This is a small project without fixed response times. You will get an answer in 
 
 ## Supported versions
 
-Only the latest release receives fixes. The app does not look for updates, so please check the [releases](https://github.com/Sec0ndLine/Studymanabu/releases) from time to time.
+Only the latest release receives fixes. The app does not look for updates, so please check the [releases](https://github.com/Sec0ndLine/LoreCraft/releases) from time to time.
 
 ## What counts
 

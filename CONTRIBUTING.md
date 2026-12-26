@@ -4,7 +4,7 @@ Thank you for helping! Bug reports, ideas and code are welcome, in English or Ge
 
 ## Ways to help
 
-- **Found a bug?** [Open an issue](https://github.com/Sec0ndLine/Studymanabu/issues/new/choose) and say what you did and what happened.
+- **Found a bug?** [Open an issue](https://github.com/Sec0ndLine/LoreCraft/issues/new/choose) and say what you did and what happened.
 - **Found a German text in the English version?** Add it to `public/js/i18n.js`, or tell us.
 - **You have Windows?** Build the installer and tell us how it went. Nobody has tested it on a real Windows computer yet.
 - **Found a security problem?** Please [report it privately](.github/SECURITY.md).
@@ -14,8 +14,8 @@ Thank you for helping! Bug reports, ideas and code are welcome, in English or Ge
 You need Node.js 22.13 or newer and nothing from npm.
 
 ```sh
-git clone https://github.com/Sec0ndLine/Studymanabu.git
-cd Studymanabu
+git clone https://github.com/Sec0ndLine/LoreCraft.git
+cd LoreCraft
 node server.js --open --data ~/lorecraft-test   # never test with your own study data
 ```
 

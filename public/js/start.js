@@ -6,9 +6,10 @@ import { EN, t as _t } from './i18n.js';
 export const isNew = ({ settings, nodes, cards }) => !settings.seeded && !nodes.size && !cards.size;
 /** Neue beginnen auf Englisch. Wer die App schon benutzt und nie eine Sprache gewählt hat, behält Deutsch (siehe lang() in i18n.js). */
 export function begin() {
-  const fresh = isNew(S);
+  const fresh = isNew(S), again = S.settings.firstStart === true; // einmal wie beim ersten Start, alles Angelegte bleibt
+  if (again) S.setSetting('firstStart', false);
   if (fresh) { if (!S.settings.lang) S.setSetting('lang', 'en'); seed(); }
-  return fresh;
+  return fresh || again;
 }
 
 /** Sprache beim allerersten Start wechseln. Beispiele, an denen noch nichts geändert wurde, ziehen mit um. */

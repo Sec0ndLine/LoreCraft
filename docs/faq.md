@@ -10,7 +10,7 @@ No. The app is free and its code is open (MIT license). Only an online AI costs 
 No, only for an online AI. A model on your own computer works without the internet too.
 
 **Which languages does it speak?**
-English and German. A new installation starts in English. To change it, open the settings at the bottom left, then **Appearance › Language**. If your app is still in German, the way is **Darstellung › Sprache › English**. Found a text that sounds odd? Please [tell us](https://github.com/Sec0ndLine/Studymanabu/issues).
+English and German. A new installation starts in English. To change it, open the settings at the bottom left, then **Appearance › Language**. If your app is still in German, the way is **Darstellung › Sprache › English**. Found a text that sounds odd? Please [tell us](https://github.com/Sec0ndLine/LoreCraft/issues).
 
 **Can I use it on Windows?**
 Yes, on Windows 10 and 11. Download `LoreCraft-…-Windows-Installer.exe` and double-click it. It is not signed, so Windows shows a warning: choose **More info**, then **Run anyway**.
@@ -37,4 +37,4 @@ They are off until you turn them on, under **Settings › Study › Breaks**.
 The app itself sends nothing. If you set up an online AI, the rules of its provider apply. [What an AI gets to see](privacy-and-security.md#what-an-ai-gets-to-see)
 
 **Something does not work. What now?**
-Please [open an issue](https://github.com/Sec0ndLine/Studymanabu/issues/new/choose), in English or German. Check that your pictures show no private notes.
+Please [open an issue](https://github.com/Sec0ndLine/LoreCraft/issues/new/choose), in English or German. Check that your pictures show no private notes.

@@ -8,7 +8,7 @@
 
 Notizen, ein unendliches Canvas und Karteikarten in einer App, die dir gehört.
 
-[![Tests](https://github.com/Sec0ndLine/Studymanabu/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/Sec0ndLine/Studymanabu/actions/workflows/tests.yml)
+[![Tests](https://github.com/Sec0ndLine/LoreCraft/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/Sec0ndLine/LoreCraft/actions/workflows/tests.yml)
 [![Lizenz: MIT](https://img.shields.io/badge/Lizenz-MIT-842d41)](LICENSE)
 ![Läuft unter Linux](https://img.shields.io/badge/läuft_unter-Linux-55464b)
 ![Kein Konto nötig](https://img.shields.io/badge/Konto-nicht_nötig-55464b)
@@ -135,7 +135,7 @@ Alle Einzelheiten stehen in der [Funktionsliste](docs/FUNKTIONEN.md).
 
 ## Installieren
 
-Fertige Dateien erscheinen unter [Releases](https://github.com/Sec0ndLine/Studymanabu/releases). Gibt es dort noch keine, kannst du die App [selbst bauen](#selbst-bauen).
+Fertige Dateien erscheinen unter [Releases](https://github.com/Sec0ndLine/LoreCraft/releases). Gibt es dort noch keine, kannst du die App [selbst bauen](#selbst-bauen).
 
 | System | Datei | So geht es |
 |---|---|---|
