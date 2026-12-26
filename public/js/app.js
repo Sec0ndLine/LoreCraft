@@ -135,7 +135,7 @@ function route() {
   } else if (kind === 'cards') {
     current = { kind: 'cards', id: null, inst: mountFlashcards(view, id || 'home', app), tab: TABS[id] ? id : 'home' };
   } else {
-    const page = Object.hasOwn(pages,kind) ? kind : 'home';
+    const page = Object.hasOwn(pages,kind) && (kind !== 'kana' || kana.length) ? kind : 'home';
     current = {kind:page, id:null, inst:studio(view,page,app)};
   }
   enterStudy(current?.kind,current?.id)
@@ -589,8 +589,9 @@ function drawSide() {
   $('#tutorBtn').title = t('KI-Tutor (Strg+J)'); $('#tutorBtn').setAttribute('aria-label', t('KI-Tutor'));
   const first = S.settings.startPage === 'boards' ? '#navBoards' : '#navReview'; // was dir wichtig ist, steht gleich unter „Heute“
   if ($('.nav [data-page=home]').nextElementSibling !== $(first)) $('.nav [data-page=home]').after($(first));
+  $('.nav-extra [data-page=kana]').hidden = !kana.length;
   $('.nav-extra [data-page=words]').hidden = !germanWords();
-  $('#moreBtn .peek').innerHTML = ['kana', ...(germanWords() ? ['words'] : []), 'album'].map((k) => symbol(k, 15, 1.6)).join('');
+  $('#moreBtn .peek').innerHTML = [...(kana.length ? ['kana'] : []), ...(germanWords() ? ['words'] : []), 'album'].map((k) => symbol(k, 15, 1.6)).join('');
   $('#brand').title = 'LoreCraft ' + (S.meta.version || '');
   const here = EXTRA.includes(current?.kind), more = here || !!S.settings.navMore;
   $('#moreNav').hidden = !more; $('#moreBtn').setAttribute('aria-expanded', String(more));

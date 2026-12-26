@@ -111,7 +111,7 @@ test('Jeder Text in t(), tn() und T`…` hat eine englische Fassung', () => {
 
 // Dateien, in denen Deutsch stehen darf, und warum.
 const MAY = {
-  'public/js/kana.js': 'Eselsbrücken in beiden Sprachen', 'public/js/memory.js': 'deutsche Merkwörter, auf Englisch ausgeblendet', 'public/js/petQuiz.js': 'Umlaute zum Vergleichen', 'public/js/pauseTalk.js': 'Umlaute für die Tonhöhe', 'public/js/blackhole.js': 'Umlaute für die Breite',
+  'public/js/petQuiz.js': 'Umlaute zum Vergleichen', 'public/js/pauseTalk.js': 'Umlaute für die Tonhöhe', 'public/js/blackhole.js': 'Umlaute für die Breite',
   'public/werkstatt/namen.js': 'das Wörterbuch der Minis', 'public/werkstatt/genes.js': 'Namen, übersetzt in bredLine()', 'public/werkstatt/life.js': 'Namen, übersetzt in speciesLine()', 'public/werkstatt/pixel.js': 'Namen, übersetzt in speciesLine()', 'public/werkstatt/food.js': 'Stichwörter zum Erkennen eines Fachs',
 };
 // Suchwörter, ein zweisprachiger Hinweis, eine Meldung für Entwickler, der Platzhalter für die KI, ein Name und CSS-Klassen

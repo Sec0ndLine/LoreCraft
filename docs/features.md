@@ -1,6 +1,6 @@
 # Features
 
-[Canvas](#canvas) · [Notes](#notes) · [Flashcards](#flashcards) · [Minis](#minis) · [Breaks](#breaks) · [Japanese](#japanese) · [AI](#ai) · [Keyboard](#keyboard)
+[Canvas](#canvas) · [Notes](#notes) · [Flashcards](#flashcards) · [Minis](#minis) · [Breaks](#breaks) · [AI](#ai) · [Keyboard](#keyboard)
 
 ## Canvas
 
@@ -94,10 +94,6 @@ Turn it on under **Settings › Study › Breaks**. It is off at first.
 After the study time you chose, your Mini asks for a break. If you continue, it lies down on the next card. During the break you see it resting in its room, with the time that is left. Your cards and your progress are not changed.
 
 You can say **Exam tomorrow** once a day to continue without a break. In hardcore mode only the break helps.
-
-## Japanese
-
-Under **More** you find a page with the 46 basic hiragana. You can practise them and make a deck from them.
 
 ## AI
 

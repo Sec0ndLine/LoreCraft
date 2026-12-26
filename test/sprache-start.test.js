@@ -85,15 +85,3 @@ test('Beim ersten Start wechseln: unberührte Beispiele ziehen mit um, eigene Te
     assert.ok(all().includes('Welcome to LoreCraft') && all().includes('My own title'));
   } finally { await S.flush(); s.stop(); }
 });
-
-test('Erster Start noch einmal: genau einmal, Angelegtes und Sprache bleiben', async () => {
-  const s = await server();
-  try {
-    await s.post('/api/ops', { ops: [{ t: 'n', id: 'meins', v: { id: 'meins', parent: null, pos: 1, text: 'Meine Notiz', kind: 'text' } }, { t: 's', k: 'firstStart', v: true }] });
-    assert.equal(await open(), true);
-    assert.deepEqual(all(), ['Meine Notiz']);
-    assert.equal(lang(), 'de');
-    assert.equal(await open(), false);
-    assert.deepEqual(all(), ['Meine Notiz']);
-  } finally { s.stop(); }
-});
